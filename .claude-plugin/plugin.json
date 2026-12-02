@@ -8,5 +8,6 @@
     "url": "https://poweredbyfutureproof.com/"
   },
   "homepage": "https://useella.com/",
-  "icon": "./.claude-plugin/icon.svg"
+  "icon": "./.claude-plugin/icon.svg",
+  "privacyPolicyUrl": "https://useella.com/privacy"
 }
