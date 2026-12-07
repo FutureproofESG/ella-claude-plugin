@@ -1,13 +1,21 @@
 {
   "name": "ella-esg",
   "displayName": "Ella ESG",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Explore your company's sustainability data and draft evidence-backed ESG and carbon reports with Ella.",
   "author": {
     "name": "Futureproof",
     "url": "https://poweredbyfutureproof.com/"
   },
   "homepage": "https://useella.com/",
-  "icon": "./.claude-plugin/icon.svg",
-  "privacyPolicyUrl": "https://useella.com/privacy"
+  "icon": "./icon.png",
+  "privacyPolicyUrl": "https://useella.com/privacy",
+  "termsOfServiceUrl": "https://useella.com/terms",
+  "keywords": [
+    "ESG",
+    "sustainability reporting",
+    "carbon reporting",
+    "carbon accounting",
+    "greenhouse gas emissions"
+  ]
 }
