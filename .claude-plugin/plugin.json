@@ -1,14 +1,14 @@
 {
   "name": "ella-esg",
   "displayName": "Ella ESG",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Explore your company's sustainability data and draft evidence-backed ESG and carbon reports with Ella.",
   "author": {
     "name": "Futureproof Tech Ltd",
     "url": "https://poweredbyfutureproof.com/"
   },
   "homepage": "https://useella.com/",
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "privacyPolicyUrl": "https://useella.com/privacy",
   "termsOfServiceUrl": "https://useella.com/terms",
   "keywords": [
